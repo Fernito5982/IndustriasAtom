@@ -1,6 +1,7 @@
 <template>
   <div class="about">
-    <h1>This is an about page</h1>
+    <h1>Hola Mundo</h1>
+    <p>Esto es un parrafo escrito desde la vista AboutView.vue</p>
   </div>
 </template>
 
@@ -9,7 +10,21 @@
   .about {
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
   }
+
+
+  @media (min-width: 800px){
+   .about {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  } 
+  }
+
 }
 </style>
